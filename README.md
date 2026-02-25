@@ -1,1 +1,3 @@
-"Briceida Mart¡nez Hern ndez, me gustar¡a crear un proyecto de aplicaci¢n m¢vil bancaria, planeo resolver la problematica de"
+"Briceida Martï¿½nez Hernï¿½ndez, me gustarï¿½a crear un proyecto de aplicaciï¿½n mï¿½vil bancaria, planeo resolver la problematica de"
+Cambios
+1
